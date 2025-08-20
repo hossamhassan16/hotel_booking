@@ -26,8 +26,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp();
 
-  Stripe.publishableKey =
-      'pk_test_51RdgOcBCJLT3Lwwbm6bgHn3FcSzKhVsxLW6MHq442TmdVSBmZNMoT43M9TA1Ga9RZcbBPYO3GTY41EyKYY54gQyf00kRUqLOq6'; // your test key
+  Stripe.publishableKey = ''; // your test key
   runApp(const HotelBooking());
 }
 

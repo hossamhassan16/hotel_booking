@@ -35,8 +35,7 @@ class BookingButton extends StatelessWidget {
       final amountInCents = (totalPrice * 100).toInt();
 
       // Step 1: Create Stripe Payment Intent
-      const secretKey =
-          'sk_test_51RdgOcBCJLT3LwwbGuNnBvUm8vGOx4M1Cinpi1pzPsaG55gmMBBAZOhrACBtLeWW6lzxJMPdMGXV5oidWqVwQ3Ae00FySbB2hg';
+      const secretKey = '';
       final response = await http.post(
         Uri.parse('https://api.stripe.com/v1/payment_intents'),
         headers: {
